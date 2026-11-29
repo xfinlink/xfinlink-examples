@@ -5007,6 +5007,19 @@
       "status": "success",
       "blog_slug": "accrual-anomaly-backtest-survivorship-bias-python",
       "script_path": "scripts/index-universe/accrual-anomaly-backtest-survivorship-bias-python.py"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "index_constituent_analysis, cross_sectional_analysis, time_series_analysis, quantitative_research",
+      "cluster": "S&P 500 history and survivorship-bias-free backtesting",
+      "target_phrase": "best and worst s&p 500 stock each year (long tail; SERP top five for 'best and worst S&P 500 stock each year history list since 1990': dqydj.com x2, vanguard.com, chartrow.com, bankrate.com, two authority sites, kept). Swapped from 'best performing s&p 500 stocks by year' (yahoo, nasdaq, morningstar, nerdwallet x2) and 'worst performing s&p 500 stocks by year' (yahoo x2, nasdaq, aol, statmuse)",
+      "title": "Best and Worst S&P 500 Stock Each Year, 1980-2024",
+      "tickers": [
+        "S&P 500 rosters in force each December 1979-2023 plus today's roster traced back; calendar-year total returns 1980-2024"
+      ],
+      "status": "success",
+      "blog_slug": "best-and-worst-sp500-stocks-by-year-python",
+      "script_path": "scripts/index-universe/best-and-worst-sp500-stocks-by-year-python.py"
     }
   ]
 }
