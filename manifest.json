@@ -5020,6 +5020,19 @@
       "status": "success",
       "blog_slug": "best-and-worst-sp500-stocks-by-year-python",
       "script_path": "scripts/index-universe/best-and-worst-sp500-stocks-by-year-python.py"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "index_constituent_analysis, drawdown_analysis, quantitative_trading, signal_evaluation, quantitative_research",
+      "cluster": "S&P 500 history and survivorship-bias-free backtesting",
+      "target_phrase": "survivorship bias (guide row) with long tail 'dollar cost averaging survivorship bias' (SERP top five 2026-11-30: wikipedia.org x2, openaccess.city.ac.uk x2, escholarship.org; two large reference pages, phrase kept; none measures it on point-in-time rosters)",
+      "title": "Dollar-Cost Averaging vs Lump Sum: Survivorship Bias Test",
+      "tickers": [
+        "S&P 500 rosters in force each month-end 2002-12 to 2023-12 plus today's roster traced back; 996 securities; SHY"
+      ],
+      "status": "success",
+      "blog_slug": "dollar-cost-averaging-survivorship-bias-python",
+      "script_path": "scripts/index-universe/dollar-cost-averaging-survivorship-bias-python.py"
     }
   ]
 }
