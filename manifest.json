@@ -5033,6 +5033,19 @@
       "status": "success",
       "blog_slug": "dollar-cost-averaging-survivorship-bias-python",
       "script_path": "scripts/index-universe/dollar-cost-averaging-survivorship-bias-python.py"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "index_constituent_analysis, cross_sectional_analysis, time_series_analysis, quantitative_research",
+      "cluster": "S&P 500 history and survivorship-bias-free backtesting",
+      "target_phrase": "how many s&p 500 stocks trade under $10 (long tail; SERP top five 2026-12-01: dollarsandsense.org, benzinga.com, equities.com x2, investing.com; fewer than three large reference sites, kept). Swapped from 'lowest priced s&p 500 stocks under $10 history by year' (nerdwallet x2, insidermonkey, wtop, entrepreneur) and 's&p 500 average share price by year' (index-level intent)",
+      "title": "S&P 500 Stocks Under $10: Count by Year, 1979-2025",
+      "tickers": [
+        "S&P 500 rosters in force each December 1979-2025 plus today's roster traced back; 1,564 securities"
+      ],
+      "status": "success",
+      "blog_slug": "sp500-stocks-under-10-dollars-by-year-python",
+      "script_path": "scripts/index-universe/sp500-stocks-under-10-dollars-by-year-python.py"
     }
   ]
 }
